@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kids Football Game</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Kids Football Game</h1>
+
+    <div class="score-board">
+        <div>
+            Player 1
+            <span id="score1">0</span>
+        </div>
+
+        <div>
+            Time
+            <span id="timer">60</span>
+        </div>
+
+        <div>
+            Player 2
+            <span id="score2">0</span>
+        </div>
+    </div>
+
+    <div id="message">
+        Player 1: W A S D
+        <br>
+        Player 2: Arrow Keys
+    </div>
+
+    <div id="field">
+
+        <div class="goal left-goal">
+            <div class="net"></div>
+        </div>
+
+        <div class="goal right-goal">
+            <div class="net"></div>
+        </div>
+
+        <div class="field-line"></div>
+
+        <div class="center-circle"></div>
+        <div class="center-dot"></div>
+
+        <div class="penalty-area left-area"></div>
+        <div class="penalty-area right-area"></div>
+
+        <div id="player1" class="player">
+            👦
+        </div>
+
+        <div id="player2" class="player">
+            👧
+        </div>
+
+        <div id="ball">
+            ⚽
+        </div>
+
+    </div>
+
+    <div class="controls">
+        <button id="startBtn">Start Game</button>
+        <button id="resetBtn">Reset Game</button>
+    </div>
+
+    <div id="winner"></div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
